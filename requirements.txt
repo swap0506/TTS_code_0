@@ -1,0 +1,10 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+httpx==0.27.0
+pydantic==2.7.4
+python-multipart==0.0.9
+piper-tts==1.2.0
+
+# Optional, only needed for the Hindi fallback path in services/tts_service.py
+# (heavier install — uncomment if you don't have a Piper Hindi voice model)
+# TTS==0.22.0

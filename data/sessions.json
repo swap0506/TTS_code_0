@@ -1,0 +1,37 @@
+[
+  {
+    "id": "s1",
+    "title": "Product Sync — Q3 Roadmap",
+    "date": "2026-07-02T10:00:00",
+    "preview": "Discussed Q3 priorities, deferred the analytics rewrite, aligned on mobile-first launch.",
+    "transcript": "Priya: Let's lock the Q3 roadmap. Top of the list is the mobile-first redesign — design has wireframes ready.\nArjun: Analytics rewrite keeps slipping. I think we defer it to Q4, it's not blocking anything urgent.\nPriya: Agreed, defer analytics. Mobile-first ships first, then the onboarding flow revamp.\nSana: I'll own onboarding. Need one more designer for two weeks.\nPriya: Approved. Arjun, please document why analytics was deferred so leadership has context.\nAction: Sana to draft onboarding scope by Friday. Arjun to write analytics deferral note."
+  },
+  {
+    "id": "s2",
+    "title": "Client Call — Meridian Corp",
+    "date": "2026-06-29T15:30:00",
+    "preview": "Meridian wants SSO support before renewal; escalated pricing concern to sales.",
+    "transcript": "Client (Meridian): We need SSO before we renew in September, it's a hard requirement now.\nUs: SSO is on our roadmap for August, we can commit to that date.\nClient: Good. Separately, the per-seat pricing is a concern as we scale past 200 seats.\nUs: We'll take that to the sales team and come back with tiered pricing options.\nDecision: Commit to SSO by August. Escalate pricing tiers to sales for review.\nAction: Send SSO timeline in writing by Wednesday. Sales to propose tiered pricing within 2 weeks."
+  },
+  {
+    "id": "s3",
+    "title": "Research Review — Forecasting Models",
+    "date": "2026-06-25T13:00:00",
+    "preview": "Reviewed wavelet decomposition results; parameter efficiency gains noted on one dataset.",
+    "transcript": "Advisor: Walk me through the latest results.\nResearcher: Integrating the learnable wavelet decomposition into the mixture-of-experts pipeline gave a solid parameter reduction on the exchange rate dataset, with roughly comparable accuracy.\nAdvisor: And the epidemiological dataset?\nResearcher: Error dropped there too, the multi-resolution decomposition seems to help with the seasonal spikes.\nAdvisor: Good. For the writeup, keep the ablations focused — show what each component contributes.\nAction: Finalize ablation table. Draft discussion section by next review."
+  },
+  {
+    "id": "s4",
+    "title": "Sprint Planning — Backend Team",
+    "date": "2026-06-22T11:15:00",
+    "preview": "Prioritized rate-limiting work; deferred cache migration; two engineers on call rotation.",
+    "transcript": "Lead: This sprint, rate-limiting on the public API is priority one, we've had abuse reports.\nDev1: I can take that, should be done in 3 days.\nLead: Cache migration to Redis Cluster — let's defer, it's risky without more testing time.\nDev2: Agreed, I'll spend this sprint writing the migration test plan instead.\nLead: Also need someone on call this week.\nDev1: I'll take on-call.\nAction: Dev1 ships rate-limiting + on-call. Dev2 drafts cache migration test plan."
+  },
+  {
+    "id": "s5",
+    "title": "All-Hands — June Update",
+    "date": "2026-06-18T09:00:00",
+    "preview": "Company hit quarterly signups target; new hires introduced; office move announced for Q4.",
+    "transcript": "CEO: Great news, we hit our quarterly signup target two weeks early, thanks to everyone.\nCEO: Please welcome our two new hires joining the design and infra teams.\nCOO: Also wanted to flag, we're moving offices in Q4, more details coming next month.\nCEO: Keep pushing, next quarter's target is even more ambitious.\nAction: HR to send new-hire intros. Facilities to share office move timeline next month."
+  }
+]
